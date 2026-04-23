@@ -1,0 +1,18 @@
+[package]
+name = "weave-cli"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.5.51", features = ["derive"] }
+tokio = { version = "1.48.0", features = ["full"] }
+tun-rs = { version = "2.7.4", features = ["tokio"] }
+weave-core = { path = "../weave-core" }
+inquire = "0.9"
+dirs = "6.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+anyhow = "1.0.102"
+proc-daemon = "1.0.0"
+interprocess = { version = "2.4.0", features = ["tokio"] }
+rkyv = "0.8.15"
